@@ -2,11 +2,13 @@
 
 Sou bacharel em Engenharia de Software pela UEPA, no Campus Paragominas. Construo sites, sistemas e automações para negócios do interior do Pará e gosto de levar IA para problemas concretos da região: dúvidas de direito do consumidor, rastreabilidade no campo, chuva e fogo na época da seca.
 
-Hoje sou trainee de controladoria na Pagrisa e estou montando a Koraki, uma empresa de sites, sistemas e automações. Antes, como jovem aprendiz no controle de processo da Hydro, fiz dashboards em Power BI e automações em VBScript para a operação, e essa vivência virou o projeto de auditoria de setpoint que está aqui embaixo.
+Hoje sou trainee de Performance na Pagrisa, com foco em análise de dados, desenvolvimento de serviços e IA aplicada na rotina, e estou montando a Koraki, uma empresa de sites, sistemas e automações. Antes, como jovem aprendiz no controle de processo da Hydro, fiz dashboards em Power BI e automações em VBScript para a operação, e essa vivência virou o projeto de auditoria de setpoint que está aqui embaixo.
 
-<a href="https://www.linkedin.com/in/jhonatanalmeida"><img src="./assets/linkedin.svg" height="44" alt="LinkedIn: jhonatanalmeida"></a>
+<a href="https://www.linkedin.com/in/jhonatanalmeida"><img src="./assets/linkedin.svg" height="46" alt="LinkedIn: jhonatanalmeida"></a>
 
-### Projetos em destaque
+<br>
+
+<img src="./assets/secao-projetos.svg" width="100%" alt="01 · Projetos em destaque">
 
 <p>
   <a href="https://github.com/jontinhaa/jusbot"><img src="./assets/projeto-jusbot.svg" width="49%" alt="JusBot: assistente jurídico com RAG que cita a lei na resposta. TCC na UEPA."></a>
@@ -21,15 +23,15 @@ Hoje sou trainee de controladoria na Pagrisa e estou montando a Koraki, uma empr
   <a href="https://github.com/jontinhaa/agent-sprint-kit"><img src="./assets/projeto-setpoint.svg" width="49%" alt="Auditoria de setpoint: agente que explica os desvios da operação em relação ao valor recomendado."></a>
 </p>
 
-### Reconhecimentos
+<img src="./assets/secao-reconhecimentos.svg" width="100%" alt="02 · Reconhecimentos">
 
 <img src="./assets/reconhecimentos.svg" width="100%" alt="ICPC: menção honrosa em 2024 e 2025. 1º lugar no Hackathon Agropec 2025. 2º lugar no Grand Prix SENAI 2025. 2º lugar no Hackathon IAGRO 2026.">
 
-### Ferramentas
+<img src="./assets/secao-ferramentas.svg" width="100%" alt="03 · Ferramentas">
 
-<img src="./assets/ferramentas.svg" width="100%" alt="Python, TypeScript, JavaScript, SQL; React, Astro, PWA; RAG, ChromaDB, LLMs locais, visão computacional, Power BI; FastAPI, Supabase, PostgreSQL, Docker, Vercel.">
+<img src="./assets/ferramentas.svg" width="100%" alt="Python, TypeScript, JavaScript, SQL; React, Astro, HTML e CSS, PWA, GSAP; RAG e ChromaDB, LLMs locais, visão computacional, Power BI; FastAPI, Supabase, PostgreSQL, Docker, Vercel.">
 
-### Atividade
+<img src="./assets/secao-atividade.svg" width="100%" alt="04 · Atividade no GitHub">
 
 <img src="https://raw.githubusercontent.com/jontinhaa/jontinhaa/output/atividade.svg" width="100%" alt="Contribuições no último ano, dias ativos, sequência atual e maior sequência de commits.">
 
@@ -38,4 +40,4 @@ Hoje sou trainee de controladoria na Pagrisa e estou montando a Koraki, uma empr
   <img src="https://raw.githubusercontent.com/jontinhaa/jontinhaa/output/snake.svg" width="100%" alt="Animação de uma cobrinha percorrendo o gráfico de contribuições.">
 </picture>
 
-<sub>O card de atividade e a cobrinha se atualizam sozinhos todo dia pelo GitHub Actions.</sub>
+<sub>O card de atividade e a cobrinha se atualizam sozinhos todo dia pelo GitHub Actions. Fontes Chakra Petch e Rajdhani, sob a licença SIL Open Font.</sub>
