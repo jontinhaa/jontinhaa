@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="48" viewBox="0 0 260 48" role="img" aria-label="LinkedIn: jhonatanalmeida">
+  <title>LinkedIn</title>
+  <rect x="0.5" y="0.5" width="259" height="47" rx="24" fill="#0f1a17" stroke="#1e322c"/>
+  <rect x="18" y="12" width="24" height="24" rx="5" fill="#34d399"/>
+  <text x="30" y="30" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0a1311">in</text>
+  <text x="56" y="30" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14.5" fill="#e7f0ea">/in/jhonatanalmeida</text>
+</svg>

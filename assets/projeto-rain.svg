@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Rain na PGM: O tempo em Paragominas agora, quando choveu por último e aviso no celular quando a chance de chuva passa de 70%. Funciona offline e não custa nada para manter.">
+  <title>Rain na PGM</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1a17"/><stop offset="1" stop-color="#0a1311"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="599" height="249" rx="16" fill="url(#g)" stroke="#1e322c"/>
+  <rect x="0.5" y="0.5" width="4" height="249" rx="2" fill="#34d399" opacity="0.85"/>
+  <g transform="translate(530,26)" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20a7 7 0 0 1 2-13 9 9 0 0 1 17 3 6 6 0 0 1-1 10z"/><path d="M12 26l-2 6M19 26l-2 6M26 26l-2 6"/></g>
+  <text x="32" y="48" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#e7f0ea">Rain na PGM</text>
+  <rect x="32" y="57" width="153" height="26" rx="13" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45"/>
+  
+  <text x="45" y="74.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#34d399">PWA · sem backend</text>
+  <text x="32" y="118" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16.5" fill="#93a89f">O tempo em Paragominas agora, quando choveu por último e</text><text x="32" y="141" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16.5" fill="#93a89f">aviso no celular quando a chance de chuva passa de 70%.</text><text x="32" y="164" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16.5" fill="#93a89f">Funciona offline e não custa nada para manter.</text>
+  <rect x="32" y="202" width="102" height="26" rx="13" fill="#0f1f1b" stroke="#1e322c"/><text x="83.0" y="219.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#93a89f">JavaScript</text><rect x="142" y="202" width="134" height="26" rx="13" fill="#0f1f1b" stroke="#1e322c"/><text x="209.0" y="219.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#93a89f">Service Worker</text><rect x="284" y="202" width="102" height="26" rx="13" fill="#0f1f1b" stroke="#1e322c"/><text x="335.0" y="219.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#93a89f">Open-Meteo</text><rect x="394" y="202" width="70" height="26" rx="13" fill="#0f1f1b" stroke="#1e322c"/><text x="429.0" y="219.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#93a89f">Vercel</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="JusBot: Assistente jurídico com RAG. Responde dúvidas de consumidor e de trabalho em linguagem simples e cita o artigo da lei que fundamenta a resposta (CDC e CLT).">
+  <title>JusBot</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1a17"/><stop offset="1" stop-color="#0a1311"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="599" height="249" rx="16" fill="url(#g)" stroke="#1e322c"/>
+  <rect x="0.5" y="0.5" width="4" height="249" rx="2" fill="#34d399" opacity="0.85"/>
+  <g transform="translate(530,26)" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 4v30M8 34h20M4 12h28M10 12l-6 12h12zM26 12l-6 12h12zM4 24a6 3 0 0 0 12 0M20 24a6 3 0 0 0 12 0"/></g>
+  <text x="32" y="48" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#e7f0ea">JusBot</text>
+  <rect x="32" y="57" width="101" height="26" rx="13" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45"/>
+  
+  <text x="45" y="74.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="12.5" fill="#34d399">TCC · UEPA</text>
+  <text x="32" y="118" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16.5" fill="#93a89f">Assistente jurídico com RAG. Responde dúvidas de</text><text x="32" y="141" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16.5" fill="#93a89f">consumidor e de trabalho em linguagem simples e cita o</text><text x="32" y="164" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16.5" fill="#93a89f">artigo da lei que fundamenta a resposta (CDC e CLT).</text>
+  <rect x="32" y="202" width="70" height="26" rx="13" fill="#0f1f1b" stroke="#1e322c"/><text x="67.0" y="219.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#93a89f">Python</text><rect x="110" y="202" width="78" height="26" rx="13" fill="#0f1f1b" stroke="#1e322c"/><text x="149.0" y="219.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#93a89f">FastAPI</text><rect x="196" y="202" width="86" height="26" rx="13" fill="#0f1f1b" stroke="#1e322c"/><text x="239.0" y="219.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#93a89f">ChromaDB</text><rect x="290" y="202" width="70" height="26" rx="13" fill="#0f1f1b" stroke="#1e322c"/><text x="325.0" y="219.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#93a89f">Claude</text><rect x="368" y="202" width="62" height="26" rx="13" fill="#0f1f1b" stroke="#1e322c"/><text x="399.0" y="219.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#93a89f">React</text>
+</svg>
