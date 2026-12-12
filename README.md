@@ -40,4 +40,6 @@ Hoje sou trainee de Performance na Pagrisa, com foco em análise de dados, desen
   <img src="https://raw.githubusercontent.com/jontinhaa/jontinhaa/output/snake.svg" width="100%" alt="Animação de uma cobrinha percorrendo o gráfico de contribuições.">
 </picture>
 
+<img src="./assets/rodape.svg" width="100%" alt="Ilustração: dois amigos de costas, sentados no alto de um prédio, olhando a lua cheia sobre a cidade.">
+
 <sub>O card de atividade e a cobrinha se atualizam sozinhos todo dia pelo GitHub Actions. Fontes Chakra Petch e Rajdhani, sob a licença SIL Open Font.</sub>

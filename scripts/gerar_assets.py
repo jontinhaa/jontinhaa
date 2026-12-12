@@ -522,6 +522,144 @@ def botao_linkedin() -> None:
     salvar("linkedin.svg", svg)
 
 
+# ---------------------------------------------------------------- rodapé: dupla olhando a lua
+
+
+def emblema(cx: float, cy: float, r: float, cor: str = AMARELO, fundo: str = PRETO) -> str:
+    """Emblema próprio: hexágono com duas barras inclinadas e um ponto (lua)."""
+    import math
+
+    pts = " ".join(
+        f"{cx + r * math.cos(math.radians(a)):.1f},{cy + r * math.sin(math.radians(a)):.1f}"
+        for a in range(30, 390, 60)
+    )
+    k = r / 10
+    return (
+        f'<polygon points="{pts}" fill="{cor}"/>'
+        f'<polygon points="{cx - 6 * k:.1f},{cy + 5 * k:.1f} {cx - 3 * k:.1f},{cy + 5 * k:.1f} {cx + 2 * k:.1f},{cy - 5 * k:.1f} {cx - 1 * k:.1f},{cy - 5 * k:.1f}" fill="{fundo}"/>'
+        f'<polygon points="{cx - 1 * k:.1f},{cy + 5 * k:.1f} {cx + 2 * k:.1f},{cy + 5 * k:.1f} {cx + 7 * k:.1f},{cy - 5 * k:.1f} {cx + 4 * k:.1f},{cy - 5 * k:.1f}" fill="{fundo}"/>'
+        f'<circle cx="{cx + 5.5 * k:.1f}" cy="{cy + 3.5 * k:.1f}" r="{1.6 * k:.1f}" fill="{fundo}"/>'
+    )
+
+
+def rodape() -> None:
+    W, H = 1200, 300
+    rng = random.Random(1984)
+    chao = 236  # topo do prédio onde os dois estão sentados
+
+    estrelas = []
+    for _ in range(70):
+        x, y = rng.uniform(0, W), rng.uniform(8, 170)
+        r = rng.choice([0.7, 0.9, 1.1, 1.5])
+        op = rng.uniform(0.25, 0.8)
+        anim = ""
+        if rng.random() < 0.25:
+            anim = f'<animate attributeName="opacity" values="{op:.2f};0.1;{op:.2f}" dur="{rng.uniform(2, 5):.1f}s" begin="{rng.uniform(0, 4):.1f}s" repeatCount="indefinite"/>'
+        estrelas.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r}" fill="#dff8ff" opacity="{op:.2f}">{anim}</circle>')
+
+    # lua
+    lx, ly, lr = 930, 118, 78
+    crateras = "".join(
+        f'<circle cx="{lx + dx}" cy="{ly + dy}" r="{rr}" fill="#9fb4c4" opacity="{o}"/>'
+        for dx, dy, rr, o in [(-28, -18, 14, 0.35), (18, -32, 8, 0.3), (24, 14, 18, 0.28), (-14, 30, 9, 0.3), (-40, 10, 6, 0.25), (44, -6, 5, 0.25)]
+    )
+
+    # cidade ao longe, na frente da lua
+    predios = []
+    x = 470
+    while x < W:
+        w = rng.randint(26, 60)
+        h = rng.randint(40, 120)
+        predios.append(f'<rect x="{x}" y="{H - 26 - h}" width="{w}" height="{h + 26}" fill="#0c0f1c"/>')
+        for jy in range(H - 26 - h + 8, H - 30, 10):
+            for jx in range(x + 5, x + w - 5, 8):
+                if rng.random() < 0.12:
+                    predios.append(f'<rect x="{jx}" y="{jy}" width="3" height="4" fill="{rng.choice([AMARELO, CIANO, MAGENTA])}" opacity="{rng.uniform(0.25, 0.7):.2f}"/>')
+        x += w + rng.randint(3, 12)
+
+    # prédio em primeiro plano, à esquerda
+    teto = f"""
+<polygon points="0,{chao} 620,{chao} 640,{chao + 14} 640,{H} 0,{H}" fill="#05060a"/>
+<rect x="0" y="{chao}" width="620" height="2" fill="{CIANO}" opacity="0.35"/>
+<rect x="60" y="{chao - 48}" width="4" height="48" fill="#0d1020"/>
+<rect x="46" y="{chao - 52}" width="32" height="6" fill="#0d1020"/>
+<circle cx="62" cy="{chao - 56}" r="3" fill="{MAGENTA}"><animate attributeName="opacity" values="1;0.15;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<rect x="110" y="{chao - 22}" width="70" height="22" fill="#0b0e1a"/>
+<rect x="116" y="{chao - 16}" width="58" height="3" fill="{LINHA_FORTE}"/>
+<rect x="116" y="{chao - 10}" width="58" height="3" fill="{LINHA_FORTE}"/>"""
+
+    # ele: de costas, jaqueta amarela de gola preta
+    dx, dy = 360, chao
+    ele = f"""
+<g>
+  <path d="M{dx - 30} {dy} L{dx - 27} {dy - 34} Q{dx - 24} {dy - 50} {dx - 8} {dy - 54} L{dx + 8} {dy - 54} Q{dx + 24} {dy - 50} {dx + 27} {dy - 34} L{dx + 30} {dy} Z" fill="{AMARELO}"/>
+  <path d="M{dx - 27} {dy - 34} L{dx - 30} {dy} L{dx - 22} {dy} L{dx - 20} {dy - 30} Z" fill="#b8ad00"/>
+  <path d="M{dx - 24} {dy - 22} L{dx + 24} {dy - 22} L{dx + 25} {dy - 15} L{dx - 25} {dy - 15} Z" fill="{PRETO}"/>
+  <path d="M{dx - 12} {dy - 54} L{dx + 12} {dy - 54} L{dx + 9} {dy - 46} L{dx - 9} {dy - 46} Z" fill="{PRETO}"/>
+  {emblema(dx, dy - 35, 7.5)}
+  <path d="M{dx - 9} {dy - 54} Q{dx - 13} {dy - 72} {dx - 2} {dy - 78} Q{dx + 11} {dy - 80} {dx + 12} {dy - 66} L{dx + 9} {dy - 54} Z" fill="#232a40"/>
+  <path d="M{dx - 12} {dy - 66} L{dx - 18} {dy - 74} L{dx - 9} {dy - 73} L{dx - 11} {dy - 82} L{dx - 2} {dy - 78} L{dx + 2} {dy - 87} L{dx + 6} {dy - 78} L{dx + 15} {dy - 82} L{dx + 11} {dy - 72} L{dx + 19} {dy - 70} L{dx + 12} {dy - 64} Z" fill="#232a40"/>
+  <path d="M{dx + 9} {dy - 54} L{dx + 12} {dy - 64} L{dx + 19} {dy - 70} L{dx + 11} {dy - 72} L{dx + 15} {dy - 82}" fill="none" stroke="#bff6ff" stroke-opacity="0.75" stroke-width="1.2"/>
+  <path d="M{dx + 27} {dy - 34} L{dx + 30} {dy}" stroke="#fffbb0" stroke-width="1.5"/>
+</g>"""
+
+    # ela: de costas, cabelo branco e ciano em corte reto, cabeça encostada nele
+    ex, ey = 404, chao
+    ela = f"""
+<defs>
+  <linearGradient id="cabelo" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f4fdff"/><stop offset="0.55" stop-color="#bff6ff"/><stop offset="1" stop-color="{CIANO}"/>
+  </linearGradient>
+</defs>
+<g>
+  <path d="M{ex - 20} {ey} L{ex - 18} {ey - 30} Q{ex - 15} {ey - 44} {ex - 4} {ey - 46} L{ex + 6} {ey - 46} Q{ex + 17} {ey - 43} {ex + 19} {ey - 30} L{ex + 21} {ey} Z" fill="#232a40"/>
+  <path d="M{ex + 19} {ey - 30} L{ex + 21} {ey}" stroke="{CIANO}" stroke-opacity="0.9" stroke-width="1.6"/>
+  <path d="M{ex - 18} {ey - 30} L{ex - 20} {ey}" stroke="#bff6ff" stroke-opacity="0.25" stroke-width="1.2"/>
+  <path d="M{ex - 6} {ey - 46} L{ex + 7} {ey - 46} L{ex + 6} {ey - 40} L{ex - 5} {ey - 40} Z" fill="#232a40"/>
+  <g transform="rotate(-12 {ex} {ey - 46})">
+    <path d="M{ex - 15} {ey - 50} Q{ex - 17} {ey - 76} {ex} {ey - 78} Q{ex + 17} {ey - 76} {ex + 15} {ey - 50} L{ex + 9} {ey - 53} L{ex + 4} {ey - 49} L{ex - 1} {ey - 53} L{ex - 6} {ey - 49} L{ex - 10} {ey - 53} Z" fill="url(#cabelo)">
+      <animate attributeName="opacity" values="1;0.85;1" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M{ex + 15} {ey - 50} Q{ex + 17} {ey - 70} {ex + 8} {ey - 76}" fill="none" stroke="{CIANO}" stroke-width="1.5" opacity="0.8"/>
+  </g>
+</g>"""
+
+    rotulo = "PRÓXIMA PARADA // LUA"
+    svg = f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Ilustração: dois amigos de costas, sentados no alto de um prédio, olhando a lua cheia sobre a cidade.">
+<title>Próxima parada: Lua</title>
+<defs>
+  {defs_comuns("r")}
+  <clipPath id="moldurar"><polygon points="{recorte(0, 0, W, H, 30, "tl br")}"/></clipPath>
+  <radialGradient id="brilho" gradientUnits="userSpaceOnUse" cx="{lx}" cy="{ly}" r="{lr * 2.6}">
+    <stop offset="0" stop-color="#bff6ff" stop-opacity="0.35"/><stop offset="1" stop-color="#bff6ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="faceLua" cx="0.4" cy="0.38" r="0.7"><stop offset="0" stop-color="#f4fbff"/><stop offset="1" stop-color="#bcd2df"/></radialGradient>
+  <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05060b"/><stop offset="1" stop-color="#0d1326"/></linearGradient>
+</defs>
+<g clip-path="url(#moldurar)">
+  <rect width="{W}" height="{H}" fill="url(#ceu)"/>
+  <rect width="{W}" height="{H}" fill="url(#gradr)" opacity="0.5"/>
+  {"".join(estrelas)}
+  <circle cx="{lx}" cy="{ly}" r="{lr * 2.6}" fill="url(#brilho)">
+    <animate attributeName="opacity" values="1;0.75;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="{lx}" cy="{ly}" r="{lr}" fill="url(#faceLua)"/>
+  {crateras}
+  {"".join(predios)}
+  {teto}
+  <g transform="translate(440 {chao}) scale(1.75) translate(-380 -{chao})">{ele}{ela}</g>
+  <rect width="{W}" height="{H}" fill="url(#scanr)"/>
+</g>
+<polygon points="{recorte(0.75, 0.75, W - 1.5, H - 1.5, 30, "tl br")}" fill="none" stroke="{LINHA_FORTE}" stroke-width="1.5"/>
+{emblema(64, 54, 16)}
+{texto(rotulo, 92, 50, "rotulo", 16, AMARELO, 3)}
+{texto("DISTÂNCIA 384.400 KM · SINAL ESTÁVEL", 92, 72, "rotulo", 13, SUAVE, 2.2)}
+</svg>
+"""
+    salvar("rodape.svg", svg)
+
+
 if __name__ == "__main__":
     cabecalho()
     divisoria("01", "PROJETOS EM DESTAQUE", "06 REGISTROS", "secao-projetos.svg")
@@ -533,4 +671,5 @@ if __name__ == "__main__":
     reconhecimentos()
     ferramentas()
     botao_linkedin()
+    rodape()
     print("ok:", sorted(x.name for x in ASSETS.glob("*.svg")))
