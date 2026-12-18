@@ -1,17 +1,17 @@
-<img src="./assets/cabecalho.svg" width="100%" alt="Jhonatan Almeida · Engenharia de Software · UEPA · Pará, Brasil">
+<img src="./assets/cabecalho.svg" width="100%" alt="Jhonatan Almeida · Engenharia de Software · IA e Full Stack · Ulianópolis, Pará">
 
-Sou bacharel em Engenharia de Software pela UEPA, no Campus Paragominas. Construo sites, sistemas e automações para negócios do interior do Pará e gosto de levar IA para problemas concretos da região: dúvidas de direito do consumidor, rastreabilidade no campo, chuva e fogo na época da seca.
+Sou engenheiro de software formado pela UEPA (2026) e trabalho com engenharia de IA e desenvolvimento full stack. Meu projeto mais completo em IA é o JusBot, meu TCC, aprovado com nota 10. É um motor RAG que responde dúvidas de direito do consumidor e do trabalho e gera peças jurídicas a partir de 3.767 trechos de cinco leis, com busca híbrida (pgvector e pg_trgm, fusão RRF), regra de abstenção e API em FastAPI. Em full stack, construí e uso em produção um app de finanças pessoais em React e TypeScript, com Supabase, bot no Telegram, IA via Groq e servidor MCP. Também desenvolvo sites e sistemas para negócios da região.
 
-Hoje sou trainee de Performance na Pagrisa, com foco em análise de dados, desenvolvimento de serviços e IA aplicada na rotina, e estou montando a Koraki, uma empresa de sites, sistemas e automações. Antes, como jovem aprendiz no controle de processo da Hydro, fiz dashboards em Power BI e automações em VBScript para a operação, e essa vivência virou o projeto de auditoria de setpoint que está aqui embaixo.
+Hoje sou Trainee de Performance na Pagrisa, onde estou me desenvolvendo em dados e IA aplicada à rotina. Antes, como Jovem Aprendiz no Controle de Processo da Norsk Hydro, montei dashboards em Power BI e automações em VBScript, e essa vivência virou o projeto de auditoria de setpoint que está aqui embaixo.
 
-<a href="https://www.linkedin.com/in/jhonatanalmeida"><img src="./assets/linkedin.svg" height="46" alt="LinkedIn: jhonatanalmeida"></a>
+<a href="https://www.linkedin.com/in/jhonatanalmeidaalvs"><img src="./assets/linkedin.svg" height="46" alt="LinkedIn: jhonatanalmeidaalvs"></a>
 
 <br>
 
 <img src="./assets/secao-projetos.svg" width="100%" alt="01 · Projetos em destaque">
 
 <p>
-  <a href="https://github.com/jontinhaa/jusbot"><img src="./assets/projeto-jusbot.svg" width="49%" alt="JusBot: assistente jurídico com RAG que cita a lei na resposta. TCC na UEPA."></a>
+  <a href="https://github.com/jontinhaa/jusbot"><img src="./assets/projeto-jusbot.svg" width="49%" alt="JusBot: motor RAG com busca híbrida que cita a lei na resposta e gera peças jurídicas. TCC na UEPA, nota 10."></a>
   <a href="https://github.com/jontinhaa/financas"><img src="./assets/projeto-financas.svg" width="49%" alt="Finanças: app de finanças pessoais para PC e celular, com o assistente Financin."></a>
 </p>
 <p>
@@ -29,7 +29,7 @@ Hoje sou trainee de Performance na Pagrisa, com foco em análise de dados, desen
 
 <img src="./assets/secao-ferramentas.svg" width="100%" alt="03 · Ferramentas">
 
-<img src="./assets/ferramentas.svg" width="100%" alt="Python, TypeScript, JavaScript, SQL; React, Astro, HTML e CSS, PWA, GSAP; RAG e ChromaDB, LLMs locais, visão computacional, Power BI; FastAPI, Supabase, PostgreSQL, Docker, Vercel.">
+<img src="./assets/ferramentas.svg" width="100%" alt="Python, TypeScript, JavaScript, SQL; React, Astro, HTML e CSS, PWA, GSAP; RAG e pgvector, LLMs locais, visão computacional, Power BI; FastAPI, Supabase, PostgreSQL, Docker, Vercel.">
 
 <img src="./assets/secao-atividade.svg" width="100%" alt="04 · Atividade no GitHub">
 
