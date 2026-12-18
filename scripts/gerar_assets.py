@@ -201,15 +201,15 @@ def cabecalho() -> None:
 </g>"""
 
     frases = [
-        "sites e sistemas para negócios do Pará",
+        "engenharia de IA e full stack",
         "IA aplicada a problemas reais",
-        "dados, automação e controle de processo",
+        "RAG, LLMs e aplicações web",
     ]
 
     leituras = [
         ("FORMAÇÃO", "ENG. SOFTWARE · UEPA"),
-        ("FOCO", "SITES · SISTEMAS · IA"),
-        ("BASE", "PARÁ, BRASIL"),
+        ("FOCO", "IA · FULL STACK"),
+        ("BASE", "ULIANÓPOLIS, PA"),
     ]
     bloco_leit = []
     lx = 56
@@ -223,7 +223,7 @@ def cabecalho() -> None:
     larg_aba = largura(aba, "rotulo", 16, 2.4) + 60
 
     svg = f"""
-<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Jhonatan Almeida. Engenharia de Software, UEPA, Pará, Brasil.">
+<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Jhonatan Almeida. Engenharia de Software, UEPA. IA e full stack. Ulianópolis, Pará.">
 <title>Jhonatan Almeida · Engenharia de Software</title>
 <defs>
   {defs_comuns("c")}
@@ -308,10 +308,10 @@ PROJETOS = [
     {
         "arq": "projeto-jusbot.svg",
         "nome": "JusBot",
-        "selo": "TCC · UEPA",
+        "selo": "TCC · nota 10",
         "premio": False,
-        "texto": "Assistente jurídico com RAG. Responde dúvidas de consumidor e de trabalho em linguagem simples e cita o artigo da lei que fundamenta a resposta (CDC e CLT).",
-        "stack": ["Python", "FastAPI", "ChromaDB", "Claude", "React"],
+        "texto": "Motor RAG do meu TCC. Responde dúvidas de consumidor e de trabalho, gera peças jurídicas e cita a lei, com busca híbrida sobre 3.767 trechos de cinco leis.",
+        "stack": ["Python", "FastAPI", "pgvector", "pg_trgm", "Claude"],
     },
     {
         "arq": "projeto-financas.svg",
@@ -465,7 +465,7 @@ def reconhecimentos() -> None:
 FERRAMENTAS = [
     ("LINGUAGENS", ["Python", "TypeScript", "JavaScript", "SQL"]),
     ("WEB E APPS", ["React", "Astro", "HTML e CSS", "PWA", "GSAP"]),
-    ("DADOS E IA", ["RAG e ChromaDB", "LLMs locais", "Visão computacional", "Power BI"]),
+    ("DADOS E IA", ["RAG e pgvector", "LLMs locais", "Visão computacional", "Power BI"]),
     ("BACK-END E INFRA", ["FastAPI", "Supabase", "PostgreSQL", "Docker", "Vercel"]),
 ]
 
@@ -505,12 +505,12 @@ def ferramentas() -> None:
 
 def botao_linkedin() -> None:
     rot = "LINKEDIN"
-    usr = "/in/jhonatanalmeida"
+    usr = "/in/jhonatanalmeidaalvs"
     w1 = largura(rot, "rotulo", 17, 2.4)
     w2 = largura(usr, "texto-forte", 18, 0.6)
     W, H = int(w1 + w2 + 118), 50
     svg = f"""
-<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="LinkedIn: jhonatanalmeida">
+<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="LinkedIn: jhonatanalmeidaalvs">
 <title>LinkedIn</title>
 <polygon points="{paralelogramo(0, 0, W, H, 16)}" fill="{PAINEL}" stroke="{LINHA_FORTE}" stroke-width="1.5"/>
 <polygon points="{paralelogramo(0, 0, w1 + 52, H, 16)}" fill="{AMARELO}"/>
